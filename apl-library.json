@@ -1,20 +1,20 @@
 {
-  "name": "meson_vs_gen",
-  "package": "meson-vs-gen",
-  "version": "1.0.0",
-  "title": "مكتبة meson_vs_gen — مكتبة vsgen للغة APL للغة APL",
-  "description": "مكتبة vsgen للغة APL. كلمات عربية للغة APL تلف حزمة vsgen.",
-  "entry": "meson_vs_gen_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "meson-vs-gen"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "meson_vs_gen"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-meson_vs_gen"
+ "name": "meson_vs_gen",
+ "package": "meson-vs-gen",
+ "version": "1.0.0",
+ "title": "مكتبة meson_vs_gen للغة APL",
+ "description": "مكتبة vsgen للغة APL. كلمات عربية للغة APL تلف حزمة vsgen.",
+ "entry": "meson_vs_gen_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "meson-vs-gen"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "meson_vs_gen"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-meson_vs_gen"
 }
